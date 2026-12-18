@@ -1,0 +1,13 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "meta": { "title": "サンマリー東京 トップページ デモ", "author": "Aliss Labs" },
+  "landingPage": "/",
+  "preferredVersions": { "php": "8.3", "wp": "latest" },
+  "login": true,
+  "features": { "networking": true },
+  "steps": [
+    { "step": "setSiteLanguage", "language": "ja" },
+    { "step": "installTheme", "themeData": { "resource": "url", "url": "https://raw.githubusercontent.com/SHUU0801/sunmarry-demo/main/sunmarry-demo.zip" }, "options": { "activate": true } },
+    { "step": "runPHP", "code": "<?php require '/wordpress/wp-content/themes/sunmarry-demo/demo-content/setup.php';" }
+  ]
+}
